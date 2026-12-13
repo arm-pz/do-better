@@ -21,6 +21,8 @@ winning answer is your call, and it asks first.
 npx skills add arm-pz/do-better --skill do-better
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/do-better
+
 Or place it in your Qoder skills directory manually:
 
 ```bash
